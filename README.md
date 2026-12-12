@@ -2,7 +2,7 @@
 
 ## Ročníkový projekt – Elektrotechnika
 
-**Autor:** Marek Kodytek
+**Autor:** Jan Kodytek
 
 ## Úvod
 
