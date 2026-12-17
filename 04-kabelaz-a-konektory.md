@@ -164,6 +164,8 @@ HDMI lze využít také k propojení kamery s vysílačem bezdrátového přenos
 - Omezená délka běžného pasivního kabelu.
 - Možnost nechtěného odpojení konektoru.
 
+<img src="kabel-premiumcord-gold-hdmi-10m-high-speed-ethernet-zlacene-konektory-image1-big_ies2803405.jpg" width="350" alt="HDMI kabel">
+*Obr. 4 – HDMI kabel s konektory typu A.*
 
 ### Použité zdroje
 
