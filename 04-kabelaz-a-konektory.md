@@ -62,3 +62,46 @@ Zdroj: [MTL Cable](https://eshop.mtlcable.cz/kabely-koaxialni-jake-pouzivat_d148
 
 - [Blackmagic Design – technické specifikace ATEM](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs)
 - [Belden – 3G-SDI kabely](https://www.belden.com/products/cable/broadcast-cable/sdi-video-coax-cable/3g-sdi)
+
+
+## 4.2 Optické kabely a převodníky
+
+Optické kabely využíváme především v případech, kdy se kamera nachází ve větší vzdálenosti od videorežie.
+
+Na rozdíl od SDI kabelu, který přenáší elektrický signál, využívá optický kabel k přenosu informací světlo. To prochází tenkým optickým vláknem, které je nejčastěji vyrobeno ze skla.
+
+### Princip optického přenosu
+
+Uvnitř optického vlákna se nachází jádro a optický plášť. Díky rozdílným indexům lomu těchto materiálů dochází k úplnému odrazu světla, které je tak vedeno uvnitř vlákna.
+
+### Typy optických vláken
+
+| Typ | Využití |
+|---|---|
+| Singlemode (jednovidové) | Přenos na velké vzdálenosti |
+| Multimode (mnohovidové) | Přenos na kratší vzdálenosti |
+
+### Optické převodníky
+
+Optický převodník je zařízení, které umožňuje převádět elektrický SDI signál na optický signál nebo naopak.
+
+Pokud kamera nemá vlastní optický výstup, je nutné použít převodník na straně kamery a druhý převodník na straně videorežie.
+
+### Využití v praxi
+
+Optický přenos využíváme například u kamery, která pořizuje celkový záběr pódia a nachází se ve větší vzdálenosti od režie.
+
+Optický kabel připojíme k převodníku, ze kterého následně vedeme SDI kabel do jednoho ze vstupů videorežie.
+
+### Výhody
+
+- Možnost přenosu signálu na velké vzdálenosti.
+- Nízký útlum signálu.
+- Odolnost proti elektromagnetickému rušení.
+- Malá hmotnost kabelu.
+
+### Nevýhody
+
+- Citlivost na přílišné ohýbání kabelu.
+- Citlivost optických konektorů na nečistoty.
+- Nutnost použití kompatibilních optických modulů nebo převodníků.
