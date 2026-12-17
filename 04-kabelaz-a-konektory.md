@@ -140,6 +140,11 @@ Oproti SDI se HDMI využívá především k propojení zařízení na kratší 
 - **Mini HDMI (typ C)** – menší konektor používaný například u fotoaparátů a kamer.
 - **Micro HDMI (typ D)** – nejmenší z těchto tří konektorů, používaný u kompaktních zařízení.
 
+<img src="Srovnání tří typů HDMI konektorů.png" width="500" alt="Typy HDMI konektorů">
+*Obr. 3 – Porovnání typů HDMI konektorů.*
+
+Zdroj: Ilustrace vytvořená pomocí ChatGPT.
+
 ### Využití v praxi
 
 U videorežie můžeme HDMI využít především k připojení monitoru, na kterém sledujeme Multiview. Díky tomu máme přehled o obrazu z jednotlivých kamer, připraveném záběru a výsledném přenosu.
