@@ -118,3 +118,49 @@ Zdroj: Vlastní návrh, grafické zpracování pomocí ChatGPT.
 
 - [FOA – Princip optického vlákna](https://www.thefoa.org/tech/ref/basic/fiber.html)
 - [Blackmagic Design – Optické převodníky](https://www.blackmagicdesign.com/products/miniconverters)
+
+## 4.3 HDMI
+
+HDMI (High-Definition Multimedia Interface) je rozhraní sloužící k přenosu digitálního obrazu a zvuku. Nejčastěji se s ním setkáváme u televizorů, počítačů, monitorů a kamer.
+
+Oproti SDI se HDMI využívá především k propojení zařízení na kratší vzdálenosti.
+
+### Základní technické parametry
+
+| Parametr | Hodnota |
+|---|---|
+| Typ signálu | Digitální |
+| Přenos obrazu a zvuku | Ano |
+| Počet kontaktů běžného konektoru | 19 |
+| Podporované rozlišení | Závisí na verzi rozhraní a kabelu |
+
+### Typy konektorů
+
+- **HDMI (typ A)** – běžný konektor používaný u monitorů, televizorů a další techniky.
+- **Mini HDMI (typ C)** – menší konektor používaný například u fotoaparátů a kamer.
+- **Micro HDMI (typ D)** – nejmenší z těchto tří konektorů, používaný u kompaktních zařízení.
+
+### Využití v praxi
+
+U videorežie můžeme HDMI využít především k připojení monitoru, na kterém sledujeme Multiview. Díky tomu máme přehled o obrazu z jednotlivých kamer, připraveném záběru a výsledném přenosu.
+
+HDMI lze využít také k propojení kamery s vysílačem bezdrátového přenosu obrazu.
+
+### Výhody
+
+- Přenos obrazu a zvuku jedním kabelem.
+- Široká dostupnost.
+- Podpora vysokého rozlišení.
+- Jednoduché zapojení.
+
+### Nevýhody
+
+- Běžné konektory nemají zajišťovací mechanismus jako BNC.
+- Omezená délka běžného pasivního kabelu.
+- Možnost nechtěného odpojení konektoru.
+
+
+### Použité zdroje
+
+- [HDMI – Typy HDMI kabelů](https://www.hdmi.org/resource/cables)
+- [Blackmagic Design – Technické specifikace videorežie](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs)
