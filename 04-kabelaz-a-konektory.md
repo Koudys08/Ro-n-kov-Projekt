@@ -105,3 +105,16 @@ Optický kabel připojíme k převodníku, ze kterého následně vedeme SDI kab
 - Citlivost na přílišné ohýbání kabelu.
 - Citlivost optických konektorů na nečistoty.
 - Nutnost použití kompatibilních optických modulů nebo převodníků.
+
+### Schéma zapojení
+
+![Schéma optického přenosu](a8c83f2a-6ebf-4a60-9034-9bc4d0e38f23.png)
+
+*Obr. 2 – Princip přenosu obrazového signálu pomocí optického kabelu.*
+
+Zdroj: Vlastní návrh, grafické zpracování pomocí ChatGPT.
+
+### Použité zdroje
+
+- [FOA – Princip optického vlákna](https://www.thefoa.org/tech/ref/basic/fiber.html)
+- [Blackmagic Design – Optické převodníky](https://www.blackmagicdesign.com/products/miniconverters)
