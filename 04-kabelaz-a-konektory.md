@@ -116,8 +116,8 @@ Zdroj: Vlastní návrh, grafické zpracování pomocí ChatGPT.
 
 ### Použité zdroje
 
-- [FOA – Princip optického vlákna](https://www.thefoa.org/tech/ref/basic/fiber.html)
-- [Blackmagic Design – Optické převodníky](https://www.blackmagicdesign.com/products/miniconverters)
+- THE FIBER OPTIC ASSOCIATION. *The FOA Reference Guide to Fiber Optics – Optical Fiber.* [online]. © 1999–2018. [cit. 2027-01-01]. Dostupné z: https://www.thefoa.org/tech/ref/basic/fiber.html
+- BLACKMAGIC DESIGN. *Mini Converters.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.blackmagicdesign.com/products/miniconverters
 
 ## 4.3 HDMI
 
@@ -169,5 +169,5 @@ HDMI lze využít také k propojení kamery s vysílačem bezdrátového přenos
 
 ### Použité zdroje
 
-- [HDMI – Typy HDMI kabelů](https://www.hdmi.org/resource/cables)
-- [Blackmagic Design – Technické specifikace videorežie](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs)
+- HDMI LICENSING ADMINISTRATOR. *HDMI Cables – Different Cable Types.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.hdmi.org/resource/cables
+- BLACKMAGIC DESIGN. *ATEM Television Studio HD8 ISO – Technical Specifications.* [online]. Technický list, 7 stran. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [Technický list](https://www.blackmagicdesign.com/api/print/to-pdf/products/atemtelevisionstudio/techspecs/W-APS-21?filename=atem-television-studio-hd8-iso-techspecs.pdf).
