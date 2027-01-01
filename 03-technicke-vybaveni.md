@@ -139,6 +139,12 @@ Tuto kameru využíváme především pro celkový záběr pódia ze vzdáleněj
 
 Díky malým rozměrům je možné kameru umístit i tam, kde by běžná televizní kamera zabírala příliš mnoho prostoru. Kamera umožňuje také vzdálené ovládání vybraných obrazových parametrů přímo z kompatibilní videorežie.
 
+<img src="Blackmagic_Micro_Studio_Camera_4K_front_500x.avif" width="350" alt="Blackmagic Micro Studio Camera 4K G2">
+
+*Blackmagic Micro Studio Camera 4K G2.*
+
+Zdroj: THE CAMERA STORE. *Blackmagic Micro Studio Camera 4K G2.* [online]. [cit. 2027-01-01]. Dostupné z: [The Camera Store](https://thecamerastore.com/products/blackmagic-micro-studio-camera-4k-g2).
+
 ### Základní technické parametry
 
 | Parametr | Hodnota |
