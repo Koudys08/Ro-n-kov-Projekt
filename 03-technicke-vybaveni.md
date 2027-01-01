@@ -254,8 +254,38 @@ Pro kamery Sony A7 IV a Sony A7S III používáme několik objektivů s různou 
 | Sony FE 24–70 mm GM II | 24–70 mm | f/2,8 | Univerzální záběry |
 | Sony FE 70–200 mm G OSS | 70–200 mm | f/4 | Detaily účinkujících |
 | Sony FE 100–400 mm GM OSS | 100–400 mm | f/4,5–5,6 | Záběry z větší vzdálenosti |
-| Samyang 14 mm | 14 mm | f/2,8 | Širokoúhlé záběry |
+| Samyang AF 14 mm F2.8 FE | 14 mm | f/2,8 | Širokoúhlé záběry |
 | Sony FE 50 mm GM | 50 mm | f/1,2 | Záběry při horším osvětlení |
+
+<h4>Fotografie používaných objektivů</h4>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="Sony_24-70_GM2.webp" width="200"><br>
+      Sony 24–70 mm F2.8 GM II
+    </td>
+    <td align="center">
+      <img src="Sony_70-200.jfif" width="200"><br>
+      Sony 70–200 mm F4 G OSS
+    </td>
+    <td align="center">
+      <img src="Sony_100-400.jfif" width="200"><br>
+      Sony 100–400 mm GM OSS
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="Sony_50mm.webp" width="200"><br>
+      Sony 50 mm F1.2 GM
+    </td>
+    <td align="center">
+      <img src="Samyang_14.jfif" width="200"><br>
+      Samyang AF 14 mm F2.8 FE
+    </td>
+    <td></td>
+  </tr>
+</table>
 
 Při výběru objektivu je důležitá především jeho ohnisková vzdálenost a světelnost. Kratší ohnisková vzdálenost umožňuje zachytit širší prostor, zatímco delší ohnisková vzdálenost umožňuje pořizovat detailnější záběry ze stejného místa.
 
@@ -263,8 +293,8 @@ Objektivy s vyšší světelností jsou výhodné zejména při večerních konc
 
 ### Použité zdroje
 
-- SONY. *SEL2470GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel2470gm/specifications
 - SONY. *SEL2470GM2 – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel2470gm2/specifications
 - SONY. *SEL70200G – Specifikace.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/fotoaparaty-objektivy/sel70200g/specifications
 - SONY. *SEL100400GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel100400gm/specifications
 - SONY. *SEL50F12GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel50f12gm/specifications
+- SAMYANG. *AF 14mm F2.8 FE*. [online]. [cit. 2027-01-01]. Dostupné z: https://www.lksamyang.com/en/products/8/af-14mm-f28-fe
