@@ -251,7 +251,6 @@ Pro kamery Sony A7 IV a Sony A7S III používáme několik objektivů s různou 
 
 | Objektiv | Ohnisková vzdálenost | Světelnost | Příklad využití |
 |---|---|---|---|
-| Sony FE 24–70 mm GM | 24–70 mm | f/2,8 | Univerzální záběry |
 | Sony FE 24–70 mm GM II | 24–70 mm | f/2,8 | Univerzální záběry |
 | Sony FE 70–200 mm G OSS | 70–200 mm | f/4 | Detaily účinkujících |
 | Sony FE 100–400 mm GM OSS | 100–400 mm | f/4,5–5,6 | Záběry z větší vzdálenosti |
