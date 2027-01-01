@@ -35,4 +35,6 @@ Pomocí tlačítek na ovládacím pultu mohu přepínat mezi jednotlivými kamer
 
 Podrobný popis jednotlivých konektorů, jejich zapojení a samotné ovládání videorežie bude uvedeno v dalších kapitolách.
 
-Zdroj technických parametrů: [Blackmagic Design – ATEM Television Studio](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs)
+### Použité zdroje
+
+BLACKMAGIC DESIGN. *ATEM Television Studio HD8 ISO – Technical Specifications.* [online]. Technický list, 7 stran. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [PDF technického listu](https://www.blackmagicdesign.com/api/print/to-pdf/products/atemtelevisionstudio/techspecs/W-APS-21?filename=atem-television-studio-hd8-iso-techspecs.pdf).
