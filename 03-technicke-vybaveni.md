@@ -179,6 +179,12 @@ Na kamerách Blackmagic URSA Broadcast G2 používáme profesionální televizn�
 
 Tento objektiv využíváme především pro detailní záběry účinkujících z větší vzdálenosti. Díky třicetinásobnému zoomu může být kamera umístěna dále od pódia, například za diváky.
 
+<img src="Fujinon 30×.jpg" width="350" alt="Fujinon LA30x7.8BRM">
+
+*Fujinon LA30x7.8BRM.*
+
+Zdroj: FUJIFILM CORPORATION. *Fujifilm Launches 4K Broadcast Zoom Lens “FUJINON LA30x7.8BRM”.* [online]. 4. 9. 2025 [cit. 2027-01-01]. Dostupné z: [Fujifilm](https://www.fujifilm.com/jp/en/news/hq/12707).
+
 | Parametr | Hodnota |
 |---|---|
 | Bajonet | B4 |
@@ -190,6 +196,12 @@ Tento objektiv využíváme především pro detailní záběry účinkujících
 ### 3.3.2 Canon HJ11ex4.7B
 
 Tento objektiv se díky své krátké ohniskové vzdálenosti hodí zejména pro širokoúhlé záběry a natáčení z menší vzdálenosti od účinkujících, například přímo pod pódiem.
+
+<img src="Canon 11×.jpg" width="350" alt="Canon HJ11ex4.7B">
+
+*Canon HJ11ex4.7B IASE.*
+
+Zdroj: VIDEOBROKERS. *Canon HJ11ex4.7B IASE – Wide Angle Lens.* [online]. [cit. 2027-01-01]. Dostupné z: [Videobrokers](https://videobrokers.com/canon-hj11ex47b-iase-514.html).
 
 | Parametr | Hodnota |
 |---|---|
@@ -204,6 +216,12 @@ Tento objektiv se díky své krátké ohniskové vzdálenosti hodí zejména pro
 Při jednom z našich větších kamerových přenosů jsme měli možnost využít zapůjčený profesionální boxový objektiv Fujinon XA77x9.5BESM-E.
 
 Podobné objektivy se používají například při televizních přenosech ze sportovních stadionů nebo velkých koncertů, kde je potřeba pořizovat detailní záběry z velké vzdálenosti.
+
+<img src="Fujinon 77×.jpg" width="400" alt="Fujinon XA77x9.5BESM-E">
+
+*Boxový objektiv Fujinon XA77x9.5BESM-E.*
+
+Zdroj: B&H PHOTO VIDEO. *Fujinon XA77X9.5BESM-E 9.5–732mm Studio/Field Box Lens.* [online]. [cit. 2027-01-01]. Dostupné z: [B&H Photo](https://www.bhphotovideo.com/c/product/1733114-REG/fujinon_xa77x9_5besm_e_digi_2_3_hdtv.html).
 
 | Parametr | Hodnota |
 |---|---|
