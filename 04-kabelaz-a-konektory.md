@@ -50,7 +50,7 @@ SDI kabely využíváme především k propojení kamer a optických převodník
 
 *Obr. 1 – Konstrukce koaxiálního kabelu.*
 
-Zdroj: [MTL Cable](https://eshop.mtlcable.cz/kabely-koaxialni-jake-pouzivat_d14848.html)
+Zdroj: MTL CABLE. *Koaxiální kabely pro televizní příjem: co byste měli vědět a jaké jsou nejlepší?* [online]. 24. 2. 2026 [cit. 2027-01-01]. Dostupné z: https://eshop.mtlcable.cz/kabely-koaxialni-jake-pouzivat_d14848.html
 
 - **Středový vodič** – přenáší elektrický signál.
 - **Dielektrikum** – izoluje středový vodič od stínění.
