@@ -38,3 +38,52 @@ Podrobný popis jednotlivých konektorů, jejich zapojení a samotné ovládán�
 ### Použité zdroje
 
 BLACKMAGIC DESIGN. *ATEM Television Studio HD8 ISO – Technical Specifications.* [online]. Technický list, 7 stran. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [PDF technického listu](https://www.blackmagicdesign.com/api/print/to-pdf/products/atemtelevisionstudio/techspecs/W-APS-21?filename=atem-television-studio-hd8-iso-techspecs.pdf).
+
+
+## 3.2 Kamery
+
+### 3.2.1 Blackmagic URSA Broadcast G2
+
+Při našich kamerových přenosech využíváme dvě profesionální kamery Blackmagic URSA Broadcast G2. Tyto kamery jsou určené především pro televizní vysílání, živé přenosy a studiovou produkci.
+
+Velkou výhodou těchto kamer je možnost použití profesionálních televizních objektivů s bajonetem B4 a jejich kompatibilita s videorežií Blackmagic Design.
+
+### Základní technické parametry
+
+| Parametr | Hodnota |
+|---|---|
+| Počet používaných kamer | 2 |
+| Výrobce | Blackmagic Design |
+| Model | URSA Broadcast G2 |
+| Obrazový snímač | 6K (23,10 × 12,99 mm) |
+| Používaný bajonet | B4 |
+| Dynamický rozsah | 13 EV |
+| SDI vstup | 1× |
+| SDI výstup | 1× |
+| SDI monitorovací výstup | 1× |
+| Podporované standardy SDI | 1.5G, 3G, 6G, 12G |
+| Vestavěné ND filtry | Clear, 2, 4 a 6 EV |
+
+Přestože kamera umožňuje interní záznam až v rozlišení 6K, při použití naší HD videorežie pracujeme s obrazovým signálem ve Full HD.
+
+### 3.2.2 Blackmagic URSA Studio Viewfinder G2
+
+Obě kamery jsou vybaveny studiovým hledákem Blackmagic URSA Studio Viewfinder G2.
+
+Jedná se o externí monitor umístěný na horní části kamery, který kameramanovi usnadňuje sledování obrazu, ostření a správnou kompozici záběru.
+
+| Parametr | Hodnota |
+|---|---|
+| Úhlopříčka displeje | 7″ |
+| Rozlišení displeje | 1920 × 1200 px |
+| Jas displeje | 2000 nitů |
+| Obrazový vstup | SDI |
+| Napájení | 12 V DC přes 4pinový XLR |
+| Sluneční clona | Ano |
+
+Díky vysokému jasu displeje je hledák dobře použitelný také při venkovních akcích za denního světla.
+
+### Použité zdroje
+
+- BLACKMAGIC DESIGN. *Blackmagic URSA Broadcast G2 – Technical Specifications.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.blackmagicdesign.com/products/blackmagicursabroadcast/techspecs/W-URSA-38
+- BLACKMAGIC DESIGN. *Blackmagic URSA Studio Viewfinder G2 – Technical Specifications.* [online]. Technický list, 4 strany. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [Technický list](https://www.blackmagicdesign.com/api/print/to-pdf/products/blackmagicursabroadcast/techspecs/W-URSA-39?filename=blackmagic-ursa-studio-viewfinder-g2-techspecs.pdf).
