@@ -106,6 +106,18 @@ Kromě profesionálních televizních kamer používáme také bezzrcadlovky Son
 
 Při živých přenosech je můžeme využít například jako bezdrátové kamery. Obrazový signál je v takovém případě veden pomocí HDMI kabelu do vysílače bezdrátového přenosu obrazu.
 
+<p>
+  <img src="SA_7_IV.jpg" width="300" alt="Sony A7 IV">
+  <img src="SA_A7S_III.jfif" width="300" alt="Sony A7S III">
+</p>
+
+*Sony Alpha A7 IV (vlevo) a Sony Alpha A7S III (vpravo).*
+
+Zdroje fotografií:
+
+- LDLC. *Sony Alpha 7 IV.* [online]. [cit. 2027-01-01]. Dostupné z: [LDLC](https://www.ldlc.com/en/product/PB00468876.html).
+- BEST BUY. *Sony A7S III Mirrorless 4K Camera Body.* [online]. [cit. 2027-01-01]. Dostupné z: [Best Buy](https://www.bestbuy.com/product/sony-a7s-iii-mirrorless-4k-camera-body-128gb-accessory-kit-bag-2-battery-bundle/J39HXT4FKP/sku/10936656).
+
 ### Porovnání technických parametrů
 
 | Parametr | Sony A7 IV | Sony A7S III |
