@@ -244,3 +244,28 @@ Zdroj: B&H PHOTO VIDEO. *Fujinon XA77X9.5BESM-E 9.5–732mm Studio/Field Box Len
 - FUJIFILM CORPORATION. *Fujifilm Launches 4K Broadcast Zoom Lens “FUJINON LA30x7.8BRM”.* [online]. 4. 9. 2025. [cit. 2027-01-01]. Dostupné z: https://www.fujifilm.com/cz/en/news/Fujifilm-Launches-4K-Broadcast-Zoom-Lens-FUJINON-LA30x7-8BRM
 - CANON. *HJ11ex4.7B – Produktová brožura.* [online]. Publikační označení 0051W633, 0508D3. [cit. 2027-01-01]. Dostupné z: https://downloads.canon.com/nw/brochures/pdf/bctv/hj11ex4.7b.pdf
 - FUJIFILM CORPORATION. *FUJINON Television Lenses & Cine Lenses 2023.* [online]. 2023. [cit. 2027-01-01]. Dostupné z: [Katalog objektivů FUJINON](https://asset.fujifilm.com/www/be/files/2023-07/dae26739db8ebe2dad253ea6eb28c676/20230316_fujinon_tv_en_0.pdf).
+
+### 3.3.4 Objektivy pro kamery Sony Alpha
+
+Pro kamery Sony A7 IV a Sony A7S III používáme několik objektivů s různou ohniskovou vzdáleností a světelností. Díky tomu můžeme podle potřeby pořizovat širokoúhlé záběry, detailní záběry účinkujících nebo záběry s rozostřeným pozadím.
+
+| Objektiv | Ohnisková vzdálenost | Světelnost | Příklad využití |
+|---|---|---|---|
+| Sony FE 24–70 mm GM | 24–70 mm | f/2,8 | Univerzální záběry |
+| Sony FE 24–70 mm GM II | 24–70 mm | f/2,8 | Univerzální záběry |
+| Sony FE 70–200 mm G OSS | 70–200 mm | f/4 | Detaily účinkujících |
+| Sony FE 100–400 mm GM OSS | 100–400 mm | f/4,5–5,6 | Záběry z větší vzdálenosti |
+| Samyang 14 mm | 14 mm | f/2,8 | Širokoúhlé záběry |
+| Sony FE 50 mm GM | 50 mm | f/1,2 | Záběry při horším osvětlení |
+
+Při výběru objektivu je důležitá především jeho ohnisková vzdálenost a světelnost. Kratší ohnisková vzdálenost umožňuje zachytit širší prostor, zatímco delší ohnisková vzdálenost umožňuje pořizovat detailnější záběry ze stejného místa.
+
+Objektivy s vyšší světelností jsou výhodné zejména při večerních koncertech a akcích s horšími světelnými podmínkami.
+
+### Použité zdroje
+
+- SONY. *SEL2470GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel2470gm/specifications
+- SONY. *SEL2470GM2 – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel2470gm2/specifications
+- SONY. *SEL70200G – Specifikace.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/fotoaparaty-objektivy/sel70200g/specifications
+- SONY. *SEL100400GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel100400gm/specifications
+- SONY. *SEL50F12GM – Technické údaje.* [online]. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/electronics/support/lenses-e-mount-lenses/sel50f12gm/specifications
