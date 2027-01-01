@@ -48,6 +48,12 @@ Při našich kamerových přenosech využíváme dvě profesionální kamery Bla
 
 Velkou výhodou těchto kamer je možnost použití profesionálních televizních objektivů s bajonetem B4 a jejich kompatibilita s videorežií Blackmagic Design.
 
+<img src="Kamera x hledak.jpg" width="400" alt="Blackmagic URSA Broadcast G2">
+
+*Blackmagic URSA Broadcast G2 se studiovým hledákem.*
+
+Zdroj: JIGSAW24. *Blackmagic URSA Broadcast G2 Live Fiber Camera Channel Bundle.* [online]. [cit. 2027-01-01]. Dostupné z: [Jigsaw24](https://store.jigsaw24.com/products/blackmagic-ursa-broadcast-g2-live-fiber-x519bae).
+
 ### Základní technické parametry
 
 | Parametr | Hodnota |
