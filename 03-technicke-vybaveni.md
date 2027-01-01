@@ -99,3 +99,56 @@ Díky vysokému jasu displeje je hledák dobře použitelný také při venkovn�
 
 - BLACKMAGIC DESIGN. *Blackmagic URSA Broadcast G2 – Technical Specifications.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.blackmagicdesign.com/products/blackmagicursabroadcast/techspecs/W-URSA-38
 - BLACKMAGIC DESIGN. *Blackmagic URSA Studio Viewfinder G2 – Technical Specifications.* [online]. Technický list, 4 strany. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [Technický list](https://www.blackmagicdesign.com/api/print/to-pdf/products/blackmagicursabroadcast/techspecs/W-URSA-39?filename=blackmagic-ursa-studio-viewfinder-g2-techspecs.pdf).
+
+### 3.2.3 Sony Alpha A7 IV a Sony Alpha A7S III
+
+Kromě profesionálních televizních kamer používáme také bezzrcadlovky Sony A7 IV a Sony A7S III. Oproti kamerám URSA Broadcast G2 mají menší rozměry a nižší hmotnost, díky čemuž umožňují kameramanovi větší volnost pohybu.
+
+Při živých přenosech je můžeme využít například jako bezdrátové kamery. Obrazový signál je v takovém případě veden pomocí HDMI kabelu do vysílače bezdrátového přenosu obrazu.
+
+### Porovnání technických parametrů
+
+| Parametr | Sony A7 IV | Sony A7S III |
+|---|---|---|
+| Modelové označení | ILCE-7M4 | ILCE-7SM3 |
+| Typ snímače | Full Frame CMOS | Full Frame CMOS |
+| Rozlišení snímače | 33 Mpx | 12,1 Mpx |
+| Maximální rozlišení videa | 4K | 4K |
+| Maximální snímková frekvence ve 4K | 60 fps | 120 fps |
+| Bajonet | Sony E | Sony E |
+| Obrazový výstup | HDMI | HDMI |
+| Stabilizace snímače | Ano | Ano |
+
+Sony A7S III je díky svým vlastnostem vhodná také pro natáčení za horších světelných podmínek, se kterými se často setkáváme právě při večerních koncertech.
+
+### 3.2.4 Blackmagic Micro Studio Camera 4K G2
+
+Tuto kameru využíváme především pro celkový záběr pódia ze vzdálenějšího místa.
+
+Díky malým rozměrům je možné kameru umístit i tam, kde by běžná televizní kamera zabírala příliš mnoho prostoru. Kamera umožňuje také vzdálené ovládání vybraných obrazových parametrů přímo z kompatibilní videorežie.
+
+### Základní technické parametry
+
+| Parametr | Hodnota |
+|---|---|
+| Výrobce | Blackmagic Design |
+| Model | Micro Studio Camera 4K G2 |
+| Typ snímače | Four Thirds |
+| Maximální rozlišení | 3840 × 2160 px |
+| Maximální snímková frekvence | 60 fps |
+| Bajonet | MFT |
+| Dynamický rozsah | 13 EV |
+| SDI vstup | 1× 12G-SDI (Micro BNC) |
+| SDI výstup | 1× 12G-SDI (Micro BNC) |
+| HDMI výstup | Full HD, až 60 fps |
+
+### 3.2.5 Kamerové stativy
+
+Pro stabilní umístění kamer při živých přenosech používáme profesionální kamerové stativy značky Sachtler. Jejich fluidní hlavy umožňují plynulé pohyby kamerou v horizontálním i vertikálním směru.
+
+### Použité zdroje
+
+- SONY. *ILCE-7M4 – Specifications.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/specifications
+- SONY. *ILCE-7SM3 – Sony Alpha A7S III.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/interchangeable-lens-cameras/products/ilce-7sm3
+- BLACKMAGIC DESIGN. *Blackmagic Micro Studio Camera 4K G2 – Technical Specifications.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.blackmagicdesign.com/products/blackmagicmicrostudiocamera/techspecs
+- BLACKMAGIC DESIGN. *Blackmagic Micro Studio Camera 4K G2 – Installation and Operation Manual.* [online]. Červen 2025. [cit. 2027-01-01]. Dostupné z: [Uživatelský manuál](https://documents.blackmagicdesign.com/UserManuals/BlackmagicMicroStudioCamera4KG2Manual.pdf?_v=1742540410000).
