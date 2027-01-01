@@ -166,6 +166,8 @@ HDMI lze využít také k propojení kamery s vysílačem bezdrátového přenos
 
 <img src="kabel-premiumcord-gold-hdmi-10m-high-speed-ethernet-zlacene-konektory-image1-big_ies2803405.jpg" width="350" alt="HDMI kabel">
 *Obr. 4 – HDMI kabel s konektory typu A.*
+Zdroj: ABCTECH. *Kabel PremiumCord GOLD HDMI 10m High Speed + Ethernet, zlacené konektory.* [online]. [cit. 2027-01-01]. Dostupné z: [ABCtech.cz](https://www.abctech.cz/kabel-premiumcord-gold-hdmi-10m-high-speed-ethernet-zlacene-konektory_d2478.html).
+
 
 ### Použité zdroje
 
