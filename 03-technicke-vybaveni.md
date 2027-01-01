@@ -170,3 +170,59 @@ Pro stabilní umístění kamer při živých přenosech používáme profesion�
 - SONY. *ILCE-7SM3 – Sony Alpha A7S III.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.sony.cz/interchangeable-lens-cameras/products/ilce-7sm3
 - BLACKMAGIC DESIGN. *Blackmagic Micro Studio Camera 4K G2 – Technical Specifications.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.blackmagicdesign.com/products/blackmagicmicrostudiocamera/techspecs
 - BLACKMAGIC DESIGN. *Blackmagic Micro Studio Camera 4K G2 – Installation and Operation Manual.* [online]. Červen 2025. [cit. 2027-01-01]. Dostupné z: [Uživatelský manuál](https://documents.blackmagicdesign.com/UserManuals/BlackmagicMicroStudioCamera4KG2Manual.pdf?_v=1742540410000).
+
+## 3.3 Objektivy
+
+Na kamerách Blackmagic URSA Broadcast G2 používáme profesionální televizní objektivy s bajonetem B4. Každý z objektivů má rozdílný rozsah ohniskové vzdálenosti, a proto se hodí pro jiný typ záběrů.
+
+### 3.3.1 Fujinon LA30x7.8BRM
+
+Tento objektiv využíváme především pro detailní záběry účinkujících z větší vzdálenosti. Díky třicetinásobnému zoomu může být kamera umístěna dále od pódia, například za diváky.
+
+| Parametr | Hodnota |
+|---|---|
+| Bajonet | B4 |
+| Optický zoom | 30× |
+| Ohnisková vzdálenost | 7,8–234 mm |
+| Optické rozlišení | 4K |
+| Hmotnost | 1,7 kg |
+
+### 3.3.2 Canon HJ11ex4.7B
+
+Tento objektiv se díky své krátké ohniskové vzdálenosti hodí zejména pro širokoúhlé záběry a natáčení z menší vzdálenosti od účinkujících, například přímo pod pódiem.
+
+| Parametr | Hodnota |
+|---|---|
+| Bajonet | B4 |
+| Optický zoom | 11× |
+| Ohnisková vzdálenost | 4,7–52 mm |
+| Vestavěný extender | 2× |
+| Ohnisková vzdálenost s extenderem | 9,4–104 mm |
+
+### 3.3.3 Zajímavost – Fujinon XA77x9.5BESM-E
+
+Při jednom z našich větších kamerových přenosů jsme měli možnost využít zapůjčený profesionální boxový objektiv Fujinon XA77x9.5BESM-E.
+
+Podobné objektivy se používají například při televizních přenosech ze sportovních stadionů nebo velkých koncertů, kde je potřeba pořizovat detailní záběry z velké vzdálenosti.
+
+| Parametr | Hodnota |
+|---|---|
+| Bajonet | B4 |
+| Optický zoom | 77× |
+| Ohnisková vzdálenost | 9,5–732 mm |
+| Vestavěný extender | 2× |
+| Ohnisková vzdálenost s extenderem | 19–1464 mm |
+
+### Porovnání objektivů
+
+| Objektiv | Optický zoom | Ohnisková vzdálenost |
+|---|---:|---:|
+| Canon HJ11ex4.7B | 11× | 4,7–52 mm |
+| Fujinon LA30x7.8BRM | 30× | 7,8–234 mm |
+| Fujinon XA77x9.5BESM-E | 77× | 9,5–732 mm |
+
+### Použité zdroje
+
+- FUJIFILM CORPORATION. *Fujifilm Launches 4K Broadcast Zoom Lens “FUJINON LA30x7.8BRM”.* [online]. 4. 9. 2025. [cit. 2027-01-01]. Dostupné z: https://www.fujifilm.com/cz/en/news/Fujifilm-Launches-4K-Broadcast-Zoom-Lens-FUJINON-LA30x7-8BRM
+- CANON. *HJ11ex4.7B – Produktová brožura.* [online]. Publikační označení 0051W633, 0508D3. [cit. 2027-01-01]. Dostupné z: https://downloads.canon.com/nw/brochures/pdf/bctv/hj11ex4.7b.pdf
+- FUJIFILM CORPORATION. *FUJINON Television Lenses & Cine Lenses 2023.* [online]. 2023. [cit. 2027-01-01]. Dostupné z: [Katalog objektivů FUJINON](https://asset.fujifilm.com/www/be/files/2023-07/dae26739db8ebe2dad253ea6eb28c676/20230316_fujinon_tv_en_0.pdf).
