@@ -78,6 +78,12 @@ Obě kamery jsou vybaveny studiovým hledákem Blackmagic URSA Studio Viewfinder
 
 Jedná se o externí monitor umístěný na horní části kamery, který kameramanovi usnadňuje sledování obrazu, ostření a správnou kompozici záběru.
 
+<img src="Pohled_kameramana.jpeg" width="400" alt="Studiový hledák z pohledu kameramana">
+
+*Studiový hledák z pohledu kameramana.*
+
+Zdroj: PRODUCTION PARTNER. *Neue Blackmagic URSA Broadcast G2 und Viewfinder verfügbar.* [online]. 16. 11. 2021 [cit. 2027-01-01]. Dostupné z: [Production Partner](https://www.production-partner.de/news/neue-blackmagic-ursa-broadcast-g2-und-viewfinder-verfuegbar/).
+
 | Parametr | Hodnota |
 |---|---|
 | Úhlopříčka displeje | 7″ |
