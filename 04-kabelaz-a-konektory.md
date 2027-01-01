@@ -60,8 +60,8 @@ Zdroj: [MTL Cable](https://eshop.mtlcable.cz/kabely-koaxialni-jake-pouzivat_d148
 
 ### Použité zdroje
 
-- [Blackmagic Design – technické specifikace ATEM](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs)
-- [Belden – 3G-SDI kabely](https://www.belden.com/products/cable/broadcast-cable/sdi-video-coax-cable/3g-sdi)
+- BLACKMAGIC DESIGN. *ATEM Television Studio HD8 ISO – Technical Specifications.* [online]. Technický list, 7 stran. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: [Technický list](https://www.blackmagicdesign.com/api/print/to-pdf/products/atemtelevisionstudio/techspecs/W-APS-21?filename=atem-television-studio-hd8-iso-techspecs.pdf).
+- BELDEN. *3G SDI.* [online]. Bez uvedení data vydání. [cit. 2027-01-01]. Dostupné z: https://www.belden.com/products/cable/broadcast-cable/sdi-video-coax-cable/3g-sdi
 
 
 ## 4.2 Optické kabely a převodníky
